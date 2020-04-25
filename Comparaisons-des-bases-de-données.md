@@ -15,6 +15,16 @@ Dans une base de données SQL, il est impossible d’ajouter des données tant q
 
 Les  schéma de données doit être conçu et mis en œuvre avant que toute logique métier puisse être développée pour manipuler des données. 
 
+**Usage**
+![SQLVSNOSQL](https://scalegrid.io/blog/wp-content/uploads/2019/02/SQL-vs-NoSQL-Cloud-Database-Use-Stats.png)
+
+**Popularité**
+
+![Popularity](https://scalegrid.io/blog/wp-content/uploads/2019/02/Most-Popular-Databases-Used-MySQL-MongoDB-PostgreSQL-Redis-Cassandra-Oracle.png)
+
+** Performance **
+![DBENgine](https://scalegrid.io/blog/wp-content/uploads/2019/02/DB-Engines-Ranking-Trend-Popularity-All-Databases-February-2019.png)
+
 ### Conclusion
 Les bases de données SQL sont principalement appelées bases de données relationnelles (SGBDR); alors que la base de données NoSQL est principalement appelée base de données distribuée ou non relationnelle.
 
