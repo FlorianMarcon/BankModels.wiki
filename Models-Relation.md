@@ -2,8 +2,19 @@
 
 ## Models
 
+### Address
+![Address](https://github.com/FlorianMarcon/BankModels/blob/master/doc/uml/Address/Address.png?raw=true)
+
+| Attributs    |      Type        |      Description        |
+|--------------|:----------------:|------------------------:|
+|  state       |  String          |  State                  |
+|  city        |  String          |  City                   |
+|  postCode    |  string          |  Post Code              |
+|  line1       |  string          |  Line 1                 |
+|  line2       |  string          |  Line 2                 |
+
 ### Bank
-![Bank](https://github.com/FlorianMarcon/BankModels/blob/master/doc/github/uml/doc/Bank/Bank.png?raw=true)
+![Bank](https://github.com/FlorianMarcon/BankModels/blob/master/doc/uml/Bank/Bank.png?raw=true)
 
 | Attributs    |      Type        |      Description        |
 |--------------|:----------------:|------------------------:|
@@ -14,7 +25,7 @@
 |  address     |  string          |  Agency's address       |
 
 ### Bank Account
-![BankAccount](https://github.com/FlorianMarcon/BankModels/blob/master/doc/github/uml/doc/BankAccount/BankAccount.png?raw=true)
+![BankAccount](https://github.com/FlorianMarcon/BankModels/blob/master/doc/uml/BankAccount/BankAccount.png?raw=true)
 
 | Attributs    |      Type        |      Description        |
 |--------------|:----------------:|------------------------:|
@@ -25,7 +36,7 @@
 
 
 ### Budget
-![Budget](https://github.com/FlorianMarcon/BankModels/blob/master/doc/github/uml/doc/Budget/Budget.png?raw=true)
+![Budget](https://github.com/FlorianMarcon/BankModels/blob/master/doc/uml/Budget/Budget.png?raw=true)
 
 
 | Attributs    |      Type      |      Description        |
@@ -38,7 +49,7 @@
 
 
 ### Credit Card
-![CreditCard](https://github.com/FlorianMarcon/BankModels/blob/master/doc/github/uml/doc/CreditCard/CreditCard.png?raw=true)
+![CreditCard](https://github.com/FlorianMarcon/BankModels/blob/master/doc/uml/CreditCard/CreditCard.png?raw=true)
 
 
 | Attributs    |      Type      |      Description        |
@@ -52,7 +63,7 @@
 |  idUser      |  ID            |  User who have budget   |
 
 ### RIB
-![RIB](https://github.com/FlorianMarcon/BankModels/blob/master/doc/github/uml/doc/RIB/RIB.png?raw=true)
+![RIB](https://github.com/FlorianMarcon/BankModels/blob/master/doc/uml/RIB/RIB.png?raw=true)
 
 | Attributs    |      Type      |      Description        |
 |--------------|:--------------:|------------------------:|
@@ -64,7 +75,7 @@
 | BIC          |  String        |  BIC                    |
 
 ### Spending
-![Spending](https://github.com/FlorianMarcon/BankModels/blob/master/doc/github/uml/doc/Spending/Spending.png?raw=true)
+![Spending](https://github.com/FlorianMarcon/BankModels/blob/master/doc/uml/Spending/Spending.png?raw=true)
 
 | Attributs    |      Type      |      Description        |
 |--------------|:--------------:|------------------------:|
@@ -76,7 +87,7 @@
 
 
 ### User
-![User](https://github.com/FlorianMarcon/BankModels/blob/master/doc/github/uml/doc/User/User.png?raw=true)
+![User](https://github.com/FlorianMarcon/BankModels/blob/master/doc/uml/User/User.png?raw=true)
 
 | Attributs    |      Type      |      Description        |
 |--------------|:--------------:|------------------------:|
@@ -84,9 +95,11 @@
 |  firstname   |  String        |  User's firstname       |
 |  lastname    |  String        |  User's lastname        |
 |  email       |  String        |  User's email           |
+|  phone       |  String        |  User's email           |
 |  password    |  String        |  User's password hashed |
 |  role        |  Roles         |  User's role            |
+|  address     |  AddressSchema |  User's address         |
 
 
 ## Relation between models
-![Relation1](https://github.com/FlorianMarcon/BankModels/blob/master/doc/github/uml/doc/Relation/Relation.png?raw=true)
+![Relation1](https://github.com/FlorianMarcon/BankModels/blob/master/doc/uml/Relation/Relation.png?raw=true)
