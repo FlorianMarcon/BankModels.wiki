@@ -43,8 +43,7 @@
 |--------------|:--------------:|------------------------:|
 |  _id         |  ID            |  Budget's _id           |
 |  name        |  String        |  Budget's fname         |
-|  maxSpend    |  Number        |  Budget's max spend by reccurenceRate        |
-|reccurenceRate|  ReccurenceRate |  Budget's reccurence rate. To know each many day budget is reinitialized           |
+|  amount      |  Number        |  Budget's max spend by reccurenceRate        |
 |  idUser      |  ID            |  User who have budget  |
 
 
