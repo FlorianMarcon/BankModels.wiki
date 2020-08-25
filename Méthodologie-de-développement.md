@@ -1,0 +1,50 @@
+# Méthodologie de développement
+
+Cette documentation à pour objectif de partager les méthodologies employées durant le développement. Afin de pouvoir produire un code similaire entre les développeurs.
+
+## Organisation du code
+
+Afin de partager les mêmes modèles de données nous avons créer tout les projets en Typescript et partageons des dépôts pour être à jour au niveau des modèles de données.
+
+### Organisation des dépôts
+
+> Github
+
+> > **BankAPI** Dépot contenant le code source de l'API est également des différents traitement pouvant être effectués au niveau serveur.
+
+> > **BankModels** Contient seulement des interfaces qui peuvent être utilisées par l'API, le Web et le Mobile.
+
+Pour accéder au dépôt voir avec les membres du groupe.
+
+### Organisation BankAPI
+
+```
+.
+|-- files
+|   `-- assets
+|       |-- 404
+|       |-- userConfirm
+|       `-- userResetPassword
+`-- src
+    |-- BankModels
+    |-- database
+    |   |-- Connections
+    |   `-- services
+    |-- express
+    |   `-- router
+    |-- graphql
+    |   |-- decorators
+    |   |-- resolvers
+    |   `-- schema
+    |-- scheduled-tasks
+    |   `-- tasks
+    |-- tests-utils
+    |-- types
+    `-- utils
+
+21 directories
+```
+
+## Exécution du code ( Docker )
+
+## VSCode
