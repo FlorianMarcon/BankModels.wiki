@@ -47,4 +47,8 @@ Pour accéder au dépôt voir avec les membres du groupe.
 
 ## Exécution du code ( Docker )
 
+```bash
+docker run --name bank-mysql -e MYSQL_ROOT_PASSWORD=password42! -e MYSQL_DATABASE=bank -p 3306:3306 -p 33060:33060 -d mysql --default-authentication-plugin=mysql_native_password
+```
+
 ## VSCode
