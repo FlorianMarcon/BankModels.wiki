@@ -1,5 +1,19 @@
 # Tâches régulières
 
+## Recherches
+
+### node-schedule
+
+[Lien](https://www.npmjs.com/package/node-schedule)
+
+- [x] Typescript
+
+### node-cron
+
+[Lien](https://www.npmjs.com/package/node-cron)
+
+- [x] Typescript
+
 ## Cron
 
 [Tutorials](https://scotch.io/tutorials/nodejs-cron-jobs-by-examples)
