@@ -2,6 +2,10 @@
 
 Ce document à pour objectif de décrire certaines requête à l'API le temps que l'équipe comprennent le fonctionnement d'une API Graphql
 
+
+URL: **http://x2022bankid1596095846000.francecentral.cloudapp.azure.com**
+PORT: 80
+
 ## login
 Cette query permet à un utilisateur de ce login
 
