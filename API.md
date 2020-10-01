@@ -19,3 +19,27 @@ query {
   logout
 }
 `
+
+## Budgets
+
+```
+mutation createBudget ($budget: BudgetCreateSchema!){
+  createBudget(budget: $budget) {
+    _id
+    name
+    amount
+  }
+}
+```
+
+```
+mutation archivateBudget($idBudget: String!) {
+  	archivateBudget(idBudget: $idBudget) {
+    _id
+    name
+    amount
+    archivated
+  }
+}
+```
+
