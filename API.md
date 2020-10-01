@@ -34,7 +34,7 @@ mutation createBudget ($budget: BudgetCreateSchema!){
 
 ```
 mutation archivateBudget($idBudget: String!) {
-  	archivateBudget(idBudget: $idBudget) {
+  archivateBudget(idBudget: $idBudget) {
     _id
     name
     amount
