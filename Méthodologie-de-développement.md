@@ -56,7 +56,10 @@ docker run --name bank-redis -p 6379:6379 -d redis:latest
 ### Pour travailler
 ```bash
 docker start bank-mysql bank-redis
+# Linus Mac
 docker run --rm -it -v $PWD:/app -p 80:80 node /bin/bash
+# Window
+docker run --rm -it -v C:\Users\Aedious\Desktop\EPITECH\EIP\BankAPI:/app -p 80:80 node /bin/bash
 cd /app
 yarn install
 yarn test
