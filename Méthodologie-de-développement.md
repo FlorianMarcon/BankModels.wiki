@@ -47,13 +47,13 @@ Pour accéder au dépôt voir avec les membres du groupe.
 
 ## Exécution du code ( Docker )
 
-### Déploiement des bases de données
+### Déploiement des bases de données - Initialisation
 ```bash
 docker run --name bank-mysql -e MYSQL_ROOT_PASSWORD=password42! -e MYSQL_DATABASE=bank -p 3306:3306 -p 33060:33060 -d mysql --default-authentication-plugin=mysql_native_password
 docker run --name bank-redis -p 6379:6379 -d redis:latest
 ```
 
-### Pour traveller
+### Pour travailler
 ```bash
 docker start bank-mysql bank-redis
 docker run --rm -it -v $PWD:/app -p 80:80 node /bin/bash
