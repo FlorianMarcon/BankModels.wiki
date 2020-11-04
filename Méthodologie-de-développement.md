@@ -57,6 +57,9 @@ docker run --name bank-redis -p 6379:6379 -d redis:latest
 ```bash
 docker start bank-mysql bank-redis
 docker run --rm -it -v $PWD:/app -p 80:80 node /bin/bash
+cd /app
+yarn install
+yarn test
 ```
 
 ## VSCode
