@@ -40,3 +40,29 @@ Pour accéder aux identififians
 
 Création d'une collection :
  - [ ] Authentification
+
+
+# Fonctionalités offerte par les API bancaire
+
+## Banque classique
+
+### Crédit agricole
+
+ - Visualisation de compte
+
+## Banque en line
+
+## Service tiers
+
+### Stripe
+
+Stripe propose un service nommé [**Stripe Issuing**](https://stripe.com/fr-gb/issuing). Ce service permet de:
+ - Créer ses propres cartes bancaire
+ - Créer des budgets
+ - Gérer les flux en direct
+
+Nous sommes rentrés en contact avec eux en début d'année. Ils nous ont indiquès que le service serait disponible au cours de l'année en France.
+Au cours de l'été nous les avons recontacté. Ils nous indiquent cette fois ci qu'ils nous tiendrons au courant quand le service arrivera en Europe.
+Nous les avons à nouveau contacté au cours de Octobre Novembre et nous avons eu la même réponse.
+
+
