@@ -66,3 +66,6 @@ Au cours de l'été nous les avons recontacté. Ils nous indiquent cette fois ci
 Nous les avons à nouveau contacté au cours de Octobre Novembre et nous avons eu la même réponse.
 
 
+## Emulation de carte sur le téléphone
+
+[how does nfc payment work](https://fin.plaid.com/articles/how-does-nfc-payment-work/)
