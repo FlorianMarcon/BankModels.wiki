@@ -69,3 +69,6 @@ Nous les avons à nouveau contacté au cours de Octobre Novembre et nous avons e
 ## Emulation de carte sur le téléphone
 
 [how does nfc payment work](https://fin.plaid.com/articles/how-does-nfc-payment-work/)
+
+
+Apple n'authorise que apple Pay pour faire du paiement sans contact. [StackOverflow](https://stackoverflow.com/questions/61816769/does-ios-nfc-support-bank-card-reading)
