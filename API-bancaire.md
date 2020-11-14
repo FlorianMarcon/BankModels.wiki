@@ -46,11 +46,24 @@ Création d'une collection :
 
 ## Banque classique
 
+ - Visualisation de compte
+
+Prise de contact avec "Gregory ROUCAYROL", Responsable du secteur innovation à montpellier pour la banque populaire du SUD. Nous avons pu le rencontrer lors des premières phases de brainstorming. Nous sommes resté en contact cet été puis nous l'avons relancer depuis Octobre. Nous avons eu une réponse pas plus.
+
 ### Crédit agricole
 
  - Visualisation de compte
 
+Prise de contact avec la responsable du Secteur Inovation du Crédit agricole "Juliette Nigrelli" en Janvier 2021. Elle à partiellement essayé de nous aider mais depuis plus de nouvelle. Nous la relancons sans réponse.
+De plus ils ne possèdent pas de support technique.
+
+### La banque populaire du Sud
+
 ## Banque en line
+
+### Qonto
+
+### Revolut
 
 ## Service tiers
 
@@ -65,6 +78,7 @@ Nous sommes rentrés en contact avec eux en début d'année. Ils nous ont indiqu
 Au cours de l'été nous les avons recontacté. Ils nous indiquent cette fois ci qu'ils nous tiendrons au courant quand le service arrivera en Europe.
 Nous les avons à nouveau contacté au cours de Octobre Novembre et nous avons eu la même réponse.
 
+### Paypal
 
 ## Emulation de carte sur le téléphone
 
