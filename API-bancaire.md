@@ -86,6 +86,13 @@ Nous les avons à nouveau contacté au cours de Octobre Novembre et nous avons e
 
 ### Paypal
 
+ - Visualisation de dépenses
+ -  Budgétisation
+
+Ne permet pas:
+
+ - de gérer les flux
+ 
 ## Emulation de carte sur le téléphone
 
 [how does nfc payment work](https://fin.plaid.com/articles/how-does-nfc-payment-work/)
