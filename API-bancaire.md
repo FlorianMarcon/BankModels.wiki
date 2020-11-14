@@ -65,11 +65,17 @@ Prise de contact avec "Gregory ROUCAYROL", Responsable du secteur innovation à 
 
 ### Qonto
 
-Api très pauvre qui ne permet uniquement:
+[API](https://api-doc.qonto.com/2.0/welcome) très pauvre qui ne permet uniquement:
 
  - Visualisation de compte
 
 ### Revolut
+
+[API](https://developer.revolut.com)
+
+### N26
+
+[API](https://support.n26.com/en-eu/security/opening-banking-psd2/psd2-open-banking-for-third-party-providers)
 
 ## Service tiers
 
