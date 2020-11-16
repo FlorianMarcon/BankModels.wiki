@@ -76,6 +76,10 @@ Prise de contact avec "Gregory ROUCAYROL", Responsable du secteur innovation à 
 
 [API](https://developer.revolut.com)
 
+- Visualisation de compte
+- Planification et gestion de paiement planifié
+ 
+
 ### N26
 ![n26](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/N26_logo_2019.svg/1200px-N26_logo_2019.svg.png)
 
